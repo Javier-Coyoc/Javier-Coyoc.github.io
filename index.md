@@ -434,6 +434,20 @@ permalink: /
   </div>
 </div>
 
+<!-- Presentation Card 7: SPP8 -->
+<div class="doc-card reverse">
+  <div class="doc-media">
+    <img src="{{ site.baseurl }}/assets/images/pitch-thumbnail.png" alt="SPP7 Pitch Preview">
+  </div>
+  <div class="doc-info">
+    <h3>SPP7 — Poster & Pitch Slide</h3>
+    <p>Final showing Poster & Pitch slide</p>
+    <div class="btn-group">
+      <a href="{{ site.baseurl }}/assets/images/SPP8-Hi-Fi-Prototype-Presentation.pdf" target="_blank" class="btn-primary">Pitch Slides (PDF)</a>
+      <a href="https://docs.google.com/presentation/d/1bW26e39QWnhevIhOOZBrQoOuna6WNlnXS77tNOwmjEI/edit?usp=sharing" target="_blank" class="btn-secondary">Pitch Source (.pptx)</a>
+    </div>
+  </div>
+</div>
 ---
 
 <h2 id="prototypes" style="font-size: 1.8rem; margin-bottom: 1.5rem;">Prototypes</h2>
