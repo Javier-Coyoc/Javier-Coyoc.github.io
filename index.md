@@ -464,3 +464,14 @@ permalink: /
 <div class="btn-group" style="margin-top: 1.25rem; margin-bottom: 2rem;">
   <a href="{{ site.baseurl }}/instructions" target="_blank" class="btn-primary">View Prototype Instructions</a>
 </div>
+
+<!-- Hi-Fi prototype -->
+<h3 style="font-size: 1.5rem; color: #0f172a; margin-top: 2rem; margin-bottom: 0.75rem;">Hi-Fi Prototype</h3>
+
+<ul style="font-size: 1.15rem; line-height: 1.8; color: #334155; margin-left: 1.25rem;">
+  <li><strong>Link:</strong> <a href="https://tuamor-xd.github.io/HCI-website/index.html" target="_blank" style="color: #007bff; font-weight: 600;">Launch Hi-Fi Prototype</a></li>
+</ul>
+
+<div class="btn-group" style="margin-top: 1.25rem; margin-bottom: 2rem;">
+  <a href="{{ site.baseurl }}/instructions" target="_blank" class="btn-primary">View Prototype Instructions</a>
+</div>
