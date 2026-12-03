@@ -339,6 +339,20 @@ permalink: /
   </div>
 </div>
 
+<!-- Report Card: SPP8 -->
+<div class="doc-card reverse">
+  <div class="doc-media">
+    <img src="{{ site.baseurl }}/assets/images/SPP5-Report.png" alt="SPP5 Report Preview">
+  </div>
+  <div class="doc-info">
+    <h3>SPP8 - Hi-Fi Prototype</h3>
+    <p>Paper prototype testing observations, task success rates, and user feedback evaluations.</p>
+    <div class="btn-group">
+      <a href="{{ site.baseurl }}/assets/reports/spp5-low-fi-prototyping-report.pdf" target="_blank" class="btn-primary">PDF Report</a>
+    </div>
+  </div>
+</div>
+
 ---
 
 <h3 id="presentations" style="font-size: 1.4rem;">Presentations</h3>
@@ -437,11 +451,11 @@ permalink: /
 <!-- Presentation Card 7: SPP8 -->
 <div class="doc-card reverse">
   <div class="doc-media">
-    <img src="{{ site.baseurl }}/assets/images/pitch-thumbnail.png" alt="SPP7 Pitch Preview">
+    <img src="{{ site.baseurl }}/assets/images/SPP8-Hi-Fi-Prototype.png" alt="SPP8 presentation image">
   </div>
   <div class="doc-info">
-    <h3>SPP7 — Poster & Pitch Slide</h3>
-    <p>Final showing Poster & Pitch slide</p>
+    <h3>SPP8 — Hi-Fi Prototype Presentation</h3>
+    <p> Hi-Fi Prototype Presentation</p>
     <div class="btn-group">
       <a href="{{ site.baseurl }}/assets/images/SPP8-Hi-Fi-Prototype-Presentation.pdf" target="_blank" class="btn-primary">Pitch Slides (PDF)</a>
       <a href="https://docs.google.com/presentation/d/1bW26e39QWnhevIhOOZBrQoOuna6WNlnXS77tNOwmjEI/edit?usp=sharing" target="_blank" class="btn-secondary">Pitch Source (.pptx)</a>
