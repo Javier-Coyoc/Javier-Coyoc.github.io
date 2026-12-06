@@ -523,7 +523,7 @@ permalink: /
       <h3>SPP8 — Hi-Fi Prototype Report</h3>
       <p>Final technical report covering high-fidelity implementation, heuristic evaluations, and usability testing results.</p>
       <div class="btn-group">
-        <a href="{{ site.baseurl }}/assets/reports/spp5-low-fi-prototyping-report.pdf" target="_blank" class="btn-primary">PDF Report</a>
+        <a href="{{ site.baseurl }}/assets/reports/SPP8 - Hi-Fi Prototype Report.pdf" target="_blank" class="btn-primary">PDF Report</a>
       </div>
     </div>
   </div>
